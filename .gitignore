@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.pt
+*.exe
+portable/
+build/
+dist/
+Output/
+auditoria_*
+dependencias.json
+licencias_auditoria.txt
