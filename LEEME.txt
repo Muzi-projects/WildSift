@@ -1,0 +1,21 @@
+WILDSIFT 1.0 RC2 - Muzi - 09/12/2026
+Candidato de publicación. No es una versión pública validada.
+
+PARA PROBAR EN WINDOWS
+Extrae el ZIP en una carpeta permanente. Ejecuta INSTALAR.bat.
+Necesitas Internet. Se utiliza Python 3.11 y winget si falta Python.
+Si acaba de instalar Python y falla, cierra la ventana y repite.
+Al terminar se crea un acceso directo en el escritorio.
+La primera detección descarga el modelo. El análisis se realiza localmente.
+Abre una carpeta, pulsa Analizar, revisa los resultados y exporta animales.
+Los originales se copian, no se eliminan. La IA puede equivocarse.
+
+PARA PREPARAR EL INSTALADOR PUBLICO
+En Windows, instala Inno Setup desde https://jrsoftware.org/isinfo.php
+Abre WildSift.iss y compila. El resultado previsto es WildSift_Setup.exe.
+No se ha compilado ni probado este instalador en Windows.
+No incluye Python ni los pesos: se descargan durante la instalación y primer uso.
+Antes de publicar: probar instalación limpia, actualización, desinstalación,
+fallos de red, análisis real, exportación, idiomas, accesibilidad y antivirus.
+Fijar versiones de dependencias tras validar un entorno limpio.
+Completar auditoría de licencias y avisos legales. No activar donaciones todavía.
