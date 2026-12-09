@@ -58,7 +58,7 @@ The current development version includes an automatic installation script.
 
 An Internet connection is required during the initial installation and model download.
 
-A standalone Windows installer is planned for future releases.
+A standalone Windows installer is not yet publicly available. Its release is pending completion of the third-party redistribution review.
 
 ## 📷 How it works
 
@@ -73,9 +73,9 @@ Photographs are processed locally on your computer. WildSift does not require a 
 
 ## 🚧 Development status
 
-Current version: 1.0 Public Edition RC2
+Current version: 1.0 Public Edition RC2 (beta)
 
-WildSift is currently under development and testing.
+WildSift is currently in beta, under development and testing. It is not a stable release.
 
 Planned improvements:
 
@@ -93,7 +93,9 @@ WildSift uses MegaDetector V6 through Microsoft Pytorch-Wildlife and other third
 - [MegaDetector](https://github.com/agentmorris/MegaDetector)
 - [Microsoft Pytorch-Wildlife](https://github.com/microsoft/CameraTraps)
 
-Third-party licences and distribution requirements are currently under review.
+WildSift’s own source code is licensed under the [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE).
+
+Third-party components retain their respective licences. See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) for the available notices. Third-party redistribution requirements are still under review, particularly for the standalone installer.
 
 ## ☕ Support the project
 
