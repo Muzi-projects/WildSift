@@ -23,6 +23,18 @@ The main objective is simplicity. No technical knowledge is required to use the 
 
 Less time reviewing photographs. More time enjoying nature.
 
+## Disclaimer
+
+WildSift is a free, independent, experimental open-source project developed as a personal hobby.
+
+The software is provided as is, without warranties, to the extent permitted by applicable law.
+
+Animal detection may produce incorrect results or miss animals. Users should manually review the results and always keep a backup of their original photographs.
+
+WildSift is not affiliated with Microsoft or the developers of its third-party components.
+
+Third-party components remain subject to their respective licenses.
+
 ## 🦊 Main features
 
 - Automatic animal detection using MegaDetector V6.
