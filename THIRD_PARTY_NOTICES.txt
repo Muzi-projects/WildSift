@@ -1064,7 +1064,7 @@ Apache License
 site-packages\aiohttp-3.14.5.dist-info\licenses\vendor\llhttp\LICENSE
 MIT License
 
-Copyright Â© 2018 Fedor Indutny
+Copyright © 2018 Fedor Indutny
 
 Permission is hereby granted, free of charge, to any person obtaining a
 copy of this software and associated documentation files (the
@@ -1291,7 +1291,7 @@ Apache License
 site-packages\annotated_doc-0.0.7.dist-info\licenses\LICENSE
 The MIT License (MIT)
 
-Copyright (c) 2025 SebastiÃ¡n RamÃ­rez
+Copyright (c) 2025 Sebastián Ramírez
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -1337,7 +1337,7 @@ SOFTWARE.
 site-packages\anyio-4.16.0.dist-info\licenses\LICENSE
 The MIT License (MIT)
 
-Copyright (c) 2018 Alex GrÃ¶nholm
+Copyright (c) 2018 Alex Grönholm
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
 this software and associated documentation files (the "Software"), to deal in
@@ -3088,12 +3088,12 @@ This license applies to above binaries in the directory cv2/.
 libfontconfig is redistributed within all opencv-python macOS packages.
 This license applies to libfontconfig binary in the directory cv2/.
 
-Copyright Â© 2000,2001,2002,2003,2004,2006,2007 Keith Packard
-Copyright Â© 2005 Patrick Lam
-Copyright Â© 2009 Roozbeh Pournader
-Copyright Â© 2008,2009 Red Hat, Inc.
-Copyright Â© 2008 Danilo Å egan
-Copyright Â© 2012 Google, Inc.
+Copyright © 2000,2001,2002,2003,2004,2006,2007 Keith Packard
+Copyright © 2005 Patrick Lam
+Copyright © 2009 Roozbeh Pournader
+Copyright © 2008,2009 Red Hat, Inc.
+Copyright © 2008 Danilo Šegan
+Copyright © 2012 Google, Inc.
 
 
 Permission to use, copy, modify, distribute, and sell this software and its
@@ -3168,7 +3168,7 @@ Introduction
   encourage you to use the following text:
 
    """
-    Portions of this software are copyright Â© <year> The FreeType
+    Portions of this software are copyright © <year> The FreeType
     Project (www.freetype.org).  All rights reserved.
    """
 
@@ -3450,7 +3450,7 @@ This license applies to libz binary in the directory cv2/.
 libdav1d is redistributed within opencv-python macOS packages.
 This license applies to libdav1d binary in the directory cv2/.
 
-Copyright Â© 2018-2019, VideoLAN and dav1d authors
+Copyright © 2018-2019, VideoLAN and dav1d authors
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -4281,9 +4281,9 @@ authors.
 Libxcb-image is redistributed within opencv-python non-headless Linux packages.
 This license applies to libxcb-image binary in the directory cv2/.
 
-Copyright Â© 2007-2008 Bart Massey <bart@cs.pdx.edu>
-Copyright Â© 2008 Julien Danjou <julien@danjou.info>
-Copyright Â© 2008 Keith Packard <keithp@keithp.com>
+Copyright © 2007-2008 Bart Massey <bart@cs.pdx.edu>
+Copyright © 2008 Julien Danjou <julien@danjou.info>
+Copyright © 2008 Keith Packard <keithp@keithp.com>
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation
@@ -4313,11 +4313,11 @@ prior written authorization from the authors.
 Libxcb-util is redistributed within opencv-python non-headless Linux packages.
 This license applies to libxcb-util binary in the directory cv2/.
 
-Copyright Â© 2008 Bart Massey <bart@cs.pdx.edu>
-Copyright Â© 2008 Ian Osgood <iano@quirkster.com>
-Copyright Â© 2008 Jamey Sharp <jamey@minilop.net>
-Copyright Â© 2008 Josh Triplett <josh@freedesktop.org>
-Copyright Â© 2008-2009 Julien Danjou <julien@danjou.info>
+Copyright © 2008 Bart Massey <bart@cs.pdx.edu>
+Copyright © 2008 Ian Osgood <iano@quirkster.com>
+Copyright © 2008 Jamey Sharp <jamey@minilop.net>
+Copyright © 2008 Josh Triplett <josh@freedesktop.org>
+Copyright © 2008-2009 Julien Danjou <julien@danjou.info>
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation
@@ -4347,7 +4347,7 @@ prior written authorization from the authors.
 Libxcb-render-util is redistributed within opencv-python non-headless Linux packages.
 This license applies to libxcb-render-util binary in the directory cv2/.
 
-Copyright Â© 2000 Keith Packard
+Copyright © 2000 Keith Packard
 
 Permission to use, copy, modify, distribute, and sell this software and its
 documentation for any purpose is hereby granted without fee, provided that
@@ -4367,7 +4367,7 @@ DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 
-Copyright Â© 2006 Jamey Sharp.
+Copyright © 2006 Jamey Sharp.
 
 Permission is hereby granted, free of charge, to any person obtaining a
 copy of this software and associated documentation files (the "Software"),
@@ -4391,7 +4391,7 @@ institutions shall not be used in advertising or otherwise to promote the
 sale, use or other dealings in this Software without prior written
 authorization from the authors.
 
-Copyright Â© 2006 Ian Osgood
+Copyright © 2006 Ian Osgood
 
 Permission is hereby granted, free of charge, to any person obtaining a
 copy of this software and associated documentation files (the "Software"),
@@ -4419,8 +4419,8 @@ authorization from the authors.
 Libxcb-icccm is redistributed within opencv-python non-headless Linux packages.
 This license applies to Libxcb-icccm binary in the directory cv2/.
 
-Copyright Â© 2008-2011 Arnaud Fontaine <arnau@debian.org>
-Copyright Â© 2007-2008 Vincent Torri <vtorri@univ-evry.fr>
+Copyright © 2008-2011 Arnaud Fontaine <arnau@debian.org>
+Copyright © 2007-2008 Vincent Torri <vtorri@univ-evry.fr>
 
 Permission  is  hereby  granted,  free  of charge,  to  any  person
 obtaining  a copy  of  this software  and associated  documentation
@@ -4587,7 +4587,7 @@ The Modified (3-clause) BSD License
 ===================================
 
 Copyright (C)2009-2022 D. R. Commander.  All Rights Reserved.<br>
-Copyright (C)2015 Viktor SzathmÃ¡ry.  All Rights Reserved.
+Copyright (C)2015 Viktor Szathmáry.  All Rights Reserved.
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
@@ -5118,7 +5118,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Files: src/obu.c
 
-Copyright Â© 2018-2019, VideoLAN and dav1d authors
+Copyright © 2018-2019, VideoLAN and dav1d authors
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -5514,7 +5514,7 @@ POSSIBILITY OF SUCH DAMAGE.
 
 KAZE Features library is redistributed within all opencv-python packages.
 
-Copyright (c) 2012, Pablo FernÃ¡ndez Alcantarilla
+Copyright (c) 2012, Pablo Fernández Alcantarilla
 All Rights Reserved
 
 Redistribution and use in source and binary forms, with or without modification,
@@ -5576,7 +5576,7 @@ WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH 
 
 dav1d library is redistributed within all opencv-python Linux packages.
 
-Copyright Â© 2018-2025, VideoLAN and dav1d authors
+Copyright © 2018-2025, VideoLAN and dav1d authors
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -5814,7 +5814,7 @@ Agreement.
 site-packages\fastapi-0.166.0.dist-info\licenses\LICENSE
 The MIT License (MIT)
 
-Copyright (c) 2018 SebastiÃ¡n RamÃ­rez
+Copyright (c) 2018 Sebastián Ramírez
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -5837,7 +5837,7 @@ THE SOFTWARE.
 site-packages\filelock-4.2.4.dist-info\licenses\LICENSE
 MIT License
 
-Copyright (c) 2025 BernÃ¡t GÃ¡bor and contributors
+Copyright (c) 2025 Bernát Gábor and contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -5860,7 +5860,7 @@ SOFTWARE.
 site-packages\filetype-1.2.0.dist-info\LICENSE
 The MIT License (MIT)
 
-Copyright (c) 2016 TomÃ¡s Aparicio
+Copyright (c) 2016 Tomás Aparicio
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -7470,7 +7470,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 site-packages\httpcore-1.0.9.dist-info\licenses\LICENSE.md
-Copyright Â© 2020, [Encode OSS Ltd](https://www.encode.io/).
+Copyright © 2020, [Encode OSS Ltd](https://www.encode.io/).
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -7499,7 +7499,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 site-packages\httpx-0.29.0.dist-info\licenses\LICENSE.md
-Copyright Â© 2019, [Encode OSS Ltd](https://www.encode.io/).
+Copyright © 2019, [Encode OSS Ltd](https://www.encode.io/).
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
@@ -9746,23 +9746,23 @@ License: MIT-Modern-Variant
   For parts of HarfBuzz that are licensed under different licenses see individual
   files names COPYING in subdirectories where applicable.
 
-  Copyright Â© 2010-2022  Google, Inc.
-  Copyright Â© 2015-2020  Ebrahim Byagowi
-  Copyright Â© 2019,2020  Facebook, Inc.
-  Copyright Â© 2012,2015  Mozilla Foundation
-  Copyright Â© 2011  Codethink Limited
-  Copyright Â© 2008,2010  Nokia Corporation and/or its subsidiary(-ies)
-  Copyright Â© 2009  Keith Stribley
-  Copyright Â© 2011  Martin Hosken and SIL International
-  Copyright Â© 2007  Chris Wilson
-  Copyright Â© 2005,2006,2020,2021,2022,2023  Behdad Esfahbod
-  Copyright Â© 2004,2007,2008,2009,2010,2013,2021,2022,2023  Red Hat, Inc.
-  Copyright Â© 1998-2005  David Turner and Werner Lemberg
-  Copyright Â© 2016  Igalia S.L.
-  Copyright Â© 2022  Matthias Clasen
-  Copyright Â© 2018,2021  Khaled Hosny
-  Copyright Â© 2018,2019,2020  Adobe, Inc
-  Copyright Â© 2013-2015  Alexei Podtelezhnikov
+  Copyright © 2010-2022  Google, Inc.
+  Copyright © 2015-2020  Ebrahim Byagowi
+  Copyright © 2019,2020  Facebook, Inc.
+  Copyright © 2012,2015  Mozilla Foundation
+  Copyright © 2011  Codethink Limited
+  Copyright © 2008,2010  Nokia Corporation and/or its subsidiary(-ies)
+  Copyright © 2009  Keith Stribley
+  Copyright © 2011  Martin Hosken and SIL International
+  Copyright © 2007  Chris Wilson
+  Copyright © 2005,2006,2020,2021,2022,2023  Behdad Esfahbod
+  Copyright © 2004,2007,2008,2009,2010,2013,2021,2022,2023  Red Hat, Inc.
+  Copyright © 1998-2005  David Turner and Werner Lemberg
+  Copyright © 2016  Igalia S.L.
+  Copyright © 2022  Matthias Clasen
+  Copyright © 2018,2021  Khaled Hosny
+  Copyright © 2018,2019,2020  Adobe, Inc
+  Copyright © 2013-2015  Alexei Podtelezhnikov
 
   For full copyright notices consult the individual files in the package.
 
@@ -9796,12 +9796,12 @@ License: CC0-1.0
 
   The laws of most jurisdictions throughout the world automatically confer
   exclusive Copyright and Related Rights (defined below) upon the creator and
-  subsequent owner(s) (each and all, an â€œownerâ€) of an original work of
-  authorship and/or a database (each, a â€œWorkâ€).
+  subsequent owner(s) (each and all, an “owner”) of an original work of
+  authorship and/or a database (each, a “Work”).
 
   Certain owners wish to permanently relinquish those rights to a Work for the
   purpose of contributing to a commons of creative, cultural and scientific works
-  (â€œCommonsâ€) that the public can reliably and without fear of later claims of
+  (“Commons”) that the public can reliably and without fear of later claims of
   infringement build upon, modify, incorporate in other works, reuse and
   redistribute as freely as possible in any form whatsoever and for any purposes,
   including without limitation commercial purposes. These owners may contribute
@@ -9812,20 +9812,20 @@ License: CC0-1.0
 
   For these and/or other purposes and motivations, and without any expectation of
   additional consideration or compensation, the person associating CC0 with a
-  Work (the â€œAffirmerâ€), to the extent that he or she is an owner of Copyright
+  Work (the “Affirmer”), to the extent that he or she is an owner of Copyright
   and Related Rights in the Work, voluntarily elects to apply CC0 to the Work and
   publicly distribute the Work under its terms, with knowledge of his or her
   Copyright and Related Rights in the Work and the meaning and intended legal
   effect of CC0 on those rights.
 
   1. Copyright and Related Rights. A Work made available under CC0 may be
-     protected by copyright and related or neighboring rights (â€œCopyright and
-     Related Rightsâ€). Copyright and Related Rights include, but are not limited
+     protected by copyright and related or neighboring rights (“Copyright and
+     Related Rights”). Copyright and Related Rights include, but are not limited
      to, the following:
      1. the right to reproduce, adapt, distribute, perform, display, communicate,
         and translate a Work;
      2. moral rights retained by the original author(s) and/or performer(s);
-     3. publicity and privacy rights pertaining to a personâ€™s image or likeness
+     3. publicity and privacy rights pertaining to a person’s image or likeness
         depicted in a Work;
      4. rights protecting against unfair competition in regards to a Work,
         subject to the limitations in paragraph 4(i), below;
@@ -9841,33 +9841,33 @@ License: CC0-1.0
 
   2. Waiver. To the greatest extent permitted by, but not in contravention of,
      applicable law, Affirmer hereby overtly, fully, permanently, irrevocably and
-     unconditionally waives, abandons, and surrenders all of Affirmerâ€™s Copyright
+     unconditionally waives, abandons, and surrenders all of Affirmer’s Copyright
      and Related Rights and associated claims and causes of action, whether now
      known or unknown (including existing as well as future claims and causes of
      action), in the Work (i) in all territories worldwide, (ii) for the maximum
      duration provided by applicable law or treaty (including future time
      extensions), (iii) in any current or future medium and for any number of
      copies, and (iv) for any purpose whatsoever, including without limitation
-     commercial, advertising or promotional purposes (the â€œWaiverâ€). Affirmer
+     commercial, advertising or promotional purposes (the “Waiver”). Affirmer
      makes the Waiver for the benefit of each member of the public at large and
-     to the detriment of Affirmerâ€™s heirs and successors, fully intending that
+     to the detriment of Affirmer’s heirs and successors, fully intending that
      such Waiver shall not be subject to revocation, rescission, cancellation,
      termination, or any other legal or equitable action to disrupt the quiet
-     enjoyment of the Work by the public as contemplated by Affirmerâ€™s express
+     enjoyment of the Work by the public as contemplated by Affirmer’s express
      Statement of Purpose.
 
   3. Public License Fallback. Should any part of the Waiver for any reason be
      judged legally invalid or ineffective under applicable law, then the Waiver
      shall be preserved to the maximum extent permitted taking into account
-     Affirmerâ€™s express Statement of Purpose. In addition, to the extent the
+     Affirmer’s express Statement of Purpose. In addition, to the extent the
      Waiver is so judged Affirmer hereby grants to each affected person a
      royalty-free, non transferable, non sublicensable, non exclusive,
-     irrevocable and unconditional license to exercise Affirmerâ€™s Copyright and
+     irrevocable and unconditional license to exercise Affirmer’s Copyright and
      Related Rights in the Work (i) in all territories worldwide, (ii) for the
      maximum duration provided by applicable law or treaty (including future time
      extensions), (iii) in any current or future medium and for any number of
      copies, and (iv) for any purpose whatsoever, including without limitation
-     commercial, advertising or promotional purposes (the â€œLicenseâ€). The License
+     commercial, advertising or promotional purposes (the “License”). The License
      shall be deemed effective as of the date CC0 was applied by Affirmer to the
      Work. Should any part of the License for any reason be judged legally
      invalid or ineffective under applicable law, such partial invalidity or
@@ -9875,7 +9875,7 @@ License: CC0-1.0
      such case Affirmer hereby affirms that he or she will not (i) exercise any
      of his or her remaining Copyright and Related Rights in the Work or (ii)
      assert any associated claims and causes of action with respect to the Work,
-     in either case contrary to Affirmerâ€™s express Statement of Purpose.
+     in either case contrary to Affirmer’s express Statement of Purpose.
 
   4. Limitations and Disclaimers.
      1. No trademark or patent rights held by Affirmer are waived, abandoned,
@@ -9889,7 +9889,7 @@ License: CC0-1.0
         extent permissible under applicable law.
      3. Affirmer disclaims responsibility for clearing rights of other persons
         that may apply to the Work or any use thereof, including without
-        limitation any personâ€™s Copyright and Related Rights in the Work.
+        limitation any person’s Copyright and Related Rights in the Work.
         Further, Affirmer disclaims responsibility for obtaining any necessary
         consents, permissions or other rights required for any use of the Work.
      4. Affirmer understands and acknowledges that Creative Commons is not a
@@ -10006,8 +10006,8 @@ Description: Complex text layout library
 License: MIT
   The MIT License (MIT)
 
-  Copyright Â© 2015 Information Technology Authority (ITA) <foss@ita.gov.om>
-  Copyright Â© 2016-2023 Khaled Hosny <khaled@aliftype.com>
+  Copyright © 2015 Information Technology Authority (ITA) <foss@ita.gov.om>
+  Copyright © 2016-2023 Khaled Hosny <khaled@aliftype.com>
 
   Permission is hereby granted, free of charge, to any person obtaining a copy
   of this software and associated documentation files (the "Software"), to deal
@@ -11342,7 +11342,7 @@ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
 LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-Â© 2020 GitHub, Inc.
+© 2020 GitHub, Inc.
 
 
 NumPy (https://github.com/numpy/numpy)
@@ -14490,12 +14490,12 @@ This license applies to above binaries in the directory cv2/.
 libfontconfig is redistributed within all opencv-python macOS packages.
 This license applies to libfontconfig binary in the directory cv2/.
 
-Copyright Â© 2000,2001,2002,2003,2004,2006,2007 Keith Packard
-Copyright Â© 2005 Patrick Lam
-Copyright Â© 2009 Roozbeh Pournader
-Copyright Â© 2008,2009 Red Hat, Inc.
-Copyright Â© 2008 Danilo Å egan
-Copyright Â© 2012 Google, Inc.
+Copyright © 2000,2001,2002,2003,2004,2006,2007 Keith Packard
+Copyright © 2005 Patrick Lam
+Copyright © 2009 Roozbeh Pournader
+Copyright © 2008,2009 Red Hat, Inc.
+Copyright © 2008 Danilo Šegan
+Copyright © 2012 Google, Inc.
 
 
 Permission to use, copy, modify, distribute, and sell this software and its
@@ -14570,7 +14570,7 @@ Introduction
   encourage you to use the following text:
 
    """
-    Portions of this software are copyright Â© <year> The FreeType
+    Portions of this software are copyright © <year> The FreeType
     Project (www.freetype.org).  All rights reserved.
    """
 
@@ -14852,7 +14852,7 @@ This license applies to libz binary in the directory cv2/.
 libdav1d is redistributed within opencv-python macOS packages.
 This license applies to libdav1d binary in the directory cv2/.
 
-Copyright Â© 2018-2019, VideoLAN and dav1d authors
+Copyright © 2018-2019, VideoLAN and dav1d authors
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -15683,9 +15683,9 @@ authors.
 Libxcb-image is redistributed within opencv-python non-headless Linux packages.
 This license applies to libxcb-image binary in the directory cv2/.
 
-Copyright Â© 2007-2008 Bart Massey <bart@cs.pdx.edu>
-Copyright Â© 2008 Julien Danjou <julien@danjou.info>
-Copyright Â© 2008 Keith Packard <keithp@keithp.com>
+Copyright © 2007-2008 Bart Massey <bart@cs.pdx.edu>
+Copyright © 2008 Julien Danjou <julien@danjou.info>
+Copyright © 2008 Keith Packard <keithp@keithp.com>
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation
@@ -15715,11 +15715,11 @@ prior written authorization from the authors.
 Libxcb-util is redistributed within opencv-python non-headless Linux packages.
 This license applies to libxcb-util binary in the directory cv2/.
 
-Copyright Â© 2008 Bart Massey <bart@cs.pdx.edu>
-Copyright Â© 2008 Ian Osgood <iano@quirkster.com>
-Copyright Â© 2008 Jamey Sharp <jamey@minilop.net>
-Copyright Â© 2008 Josh Triplett <josh@freedesktop.org>
-Copyright Â© 2008-2009 Julien Danjou <julien@danjou.info>
+Copyright © 2008 Bart Massey <bart@cs.pdx.edu>
+Copyright © 2008 Ian Osgood <iano@quirkster.com>
+Copyright © 2008 Jamey Sharp <jamey@minilop.net>
+Copyright © 2008 Josh Triplett <josh@freedesktop.org>
+Copyright © 2008-2009 Julien Danjou <julien@danjou.info>
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation
@@ -15749,7 +15749,7 @@ prior written authorization from the authors.
 Libxcb-render-util is redistributed within opencv-python non-headless Linux packages.
 This license applies to libxcb-render-util binary in the directory cv2/.
 
-Copyright Â© 2000 Keith Packard
+Copyright © 2000 Keith Packard
 
 Permission to use, copy, modify, distribute, and sell this software and its
 documentation for any purpose is hereby granted without fee, provided that
@@ -15769,7 +15769,7 @@ DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 
-Copyright Â© 2006 Jamey Sharp.
+Copyright © 2006 Jamey Sharp.
 
 Permission is hereby granted, free of charge, to any person obtaining a
 copy of this software and associated documentation files (the "Software"),
@@ -15793,7 +15793,7 @@ institutions shall not be used in advertising or otherwise to promote the
 sale, use or other dealings in this Software without prior written
 authorization from the authors.
 
-Copyright Â© 2006 Ian Osgood
+Copyright © 2006 Ian Osgood
 
 Permission is hereby granted, free of charge, to any person obtaining a
 copy of this software and associated documentation files (the "Software"),
@@ -15821,8 +15821,8 @@ authorization from the authors.
 Libxcb-icccm is redistributed within opencv-python non-headless Linux packages.
 This license applies to Libxcb-icccm binary in the directory cv2/.
 
-Copyright Â© 2008-2011 Arnaud Fontaine <arnau@debian.org>
-Copyright Â© 2007-2008 Vincent Torri <vtorri@univ-evry.fr>
+Copyright © 2008-2011 Arnaud Fontaine <arnau@debian.org>
+Copyright © 2007-2008 Vincent Torri <vtorri@univ-evry.fr>
 
 Permission  is  hereby  granted,  free  of charge,  to  any  person
 obtaining  a copy  of  this software  and associated  documentation
@@ -15989,7 +15989,7 @@ The Modified (3-clause) BSD License
 ===================================
 
 Copyright (C)2009-2022 D. R. Commander.  All Rights Reserved.<br>
-Copyright (C)2015 Viktor SzathmÃ¡ry.  All Rights Reserved.
+Copyright (C)2015 Viktor Szathmáry.  All Rights Reserved.
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
@@ -16520,7 +16520,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Files: src/obu.c
 
-Copyright Â© 2018-2019, VideoLAN and dav1d authors
+Copyright © 2018-2019, VideoLAN and dav1d authors
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -16916,7 +16916,7 @@ POSSIBILITY OF SUCH DAMAGE.
 
 KAZE Features library is redistributed within all opencv-python packages.
 
-Copyright (c) 2012, Pablo FernÃ¡ndez Alcantarilla
+Copyright (c) 2012, Pablo Fernández Alcantarilla
 All Rights Reserved
 
 Redistribution and use in source and binary forms, with or without modification,
@@ -16978,7 +16978,7 @@ WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH 
 
 dav1d library is redistributed within all opencv-python Linux packages.
 
-Copyright Â© 2018-2025, VideoLAN and dav1d authors
+Copyright © 2018-2025, VideoLAN and dav1d authors
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -18160,12 +18160,12 @@ This license applies to above binaries in the directory cv2/.
 libfontconfig is redistributed within all opencv-python macOS packages.
 This license applies to libfontconfig binary in the directory cv2/.
 
-Copyright Â© 2000,2001,2002,2003,2004,2006,2007 Keith Packard
-Copyright Â© 2005 Patrick Lam
-Copyright Â© 2009 Roozbeh Pournader
-Copyright Â© 2008,2009 Red Hat, Inc.
-Copyright Â© 2008 Danilo Å egan
-Copyright Â© 2012 Google, Inc.
+Copyright © 2000,2001,2002,2003,2004,2006,2007 Keith Packard
+Copyright © 2005 Patrick Lam
+Copyright © 2009 Roozbeh Pournader
+Copyright © 2008,2009 Red Hat, Inc.
+Copyright © 2008 Danilo Šegan
+Copyright © 2012 Google, Inc.
 
 
 Permission to use, copy, modify, distribute, and sell this software and its
@@ -18240,7 +18240,7 @@ Introduction
   encourage you to use the following text:
 
    """
-    Portions of this software are copyright Â© <year> The FreeType
+    Portions of this software are copyright © <year> The FreeType
     Project (www.freetype.org).  All rights reserved.
    """
 
@@ -18522,7 +18522,7 @@ This license applies to libz binary in the directory cv2/.
 libdav1d is redistributed within opencv-python macOS packages.
 This license applies to libdav1d binary in the directory cv2/.
 
-Copyright Â© 2018-2019, VideoLAN and dav1d authors
+Copyright © 2018-2019, VideoLAN and dav1d authors
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -19353,9 +19353,9 @@ authors.
 Libxcb-image is redistributed within opencv-python non-headless Linux packages.
 This license applies to libxcb-image binary in the directory cv2/.
 
-Copyright Â© 2007-2008 Bart Massey <bart@cs.pdx.edu>
-Copyright Â© 2008 Julien Danjou <julien@danjou.info>
-Copyright Â© 2008 Keith Packard <keithp@keithp.com>
+Copyright © 2007-2008 Bart Massey <bart@cs.pdx.edu>
+Copyright © 2008 Julien Danjou <julien@danjou.info>
+Copyright © 2008 Keith Packard <keithp@keithp.com>
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation
@@ -19385,11 +19385,11 @@ prior written authorization from the authors.
 Libxcb-util is redistributed within opencv-python non-headless Linux packages.
 This license applies to libxcb-util binary in the directory cv2/.
 
-Copyright Â© 2008 Bart Massey <bart@cs.pdx.edu>
-Copyright Â© 2008 Ian Osgood <iano@quirkster.com>
-Copyright Â© 2008 Jamey Sharp <jamey@minilop.net>
-Copyright Â© 2008 Josh Triplett <josh@freedesktop.org>
-Copyright Â© 2008-2009 Julien Danjou <julien@danjou.info>
+Copyright © 2008 Bart Massey <bart@cs.pdx.edu>
+Copyright © 2008 Ian Osgood <iano@quirkster.com>
+Copyright © 2008 Jamey Sharp <jamey@minilop.net>
+Copyright © 2008 Josh Triplett <josh@freedesktop.org>
+Copyright © 2008-2009 Julien Danjou <julien@danjou.info>
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation
@@ -19419,7 +19419,7 @@ prior written authorization from the authors.
 Libxcb-render-util is redistributed within opencv-python non-headless Linux packages.
 This license applies to libxcb-render-util binary in the directory cv2/.
 
-Copyright Â© 2000 Keith Packard
+Copyright © 2000 Keith Packard
 
 Permission to use, copy, modify, distribute, and sell this software and its
 documentation for any purpose is hereby granted without fee, provided that
@@ -19439,7 +19439,7 @@ DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 
-Copyright Â© 2006 Jamey Sharp.
+Copyright © 2006 Jamey Sharp.
 
 Permission is hereby granted, free of charge, to any person obtaining a
 copy of this software and associated documentation files (the "Software"),
@@ -19463,7 +19463,7 @@ institutions shall not be used in advertising or otherwise to promote the
 sale, use or other dealings in this Software without prior written
 authorization from the authors.
 
-Copyright Â© 2006 Ian Osgood
+Copyright © 2006 Ian Osgood
 
 Permission is hereby granted, free of charge, to any person obtaining a
 copy of this software and associated documentation files (the "Software"),
@@ -19491,8 +19491,8 @@ authorization from the authors.
 Libxcb-icccm is redistributed within opencv-python non-headless Linux packages.
 This license applies to Libxcb-icccm binary in the directory cv2/.
 
-Copyright Â© 2008-2011 Arnaud Fontaine <arnau@debian.org>
-Copyright Â© 2007-2008 Vincent Torri <vtorri@univ-evry.fr>
+Copyright © 2008-2011 Arnaud Fontaine <arnau@debian.org>
+Copyright © 2007-2008 Vincent Torri <vtorri@univ-evry.fr>
 
 Permission  is  hereby  granted,  free  of charge,  to  any  person
 obtaining  a copy  of  this software  and associated  documentation
@@ -19659,7 +19659,7 @@ The Modified (3-clause) BSD License
 ===================================
 
 Copyright (C)2009-2022 D. R. Commander.  All Rights Reserved.<br>
-Copyright (C)2015 Viktor SzathmÃ¡ry.  All Rights Reserved.
+Copyright (C)2015 Viktor Szathmáry.  All Rights Reserved.
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
@@ -20190,7 +20190,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Files: src/obu.c
 
-Copyright Â© 2018-2019, VideoLAN and dav1d authors
+Copyright © 2018-2019, VideoLAN and dav1d authors
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -20586,7 +20586,7 @@ POSSIBILITY OF SUCH DAMAGE.
 
 KAZE Features library is redistributed within all opencv-python packages.
 
-Copyright (c) 2012, Pablo FernÃ¡ndez Alcantarilla
+Copyright (c) 2012, Pablo Fernández Alcantarilla
 All Rights Reserved
 
 Redistribution and use in source and binary forms, with or without modification,
@@ -20648,7 +20648,7 @@ WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH 
 
 dav1d library is redistributed within all opencv-python Linux packages.
 
-Copyright Â© 2018-2025, VideoLAN and dav1d authors
+Copyright © 2018-2025, VideoLAN and dav1d authors
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -21825,12 +21825,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 site-packages\pillow-10.4.0.dist-info\LICENSE
 The Python Imaging Library (PIL) is
 
-    Copyright Â© 1997-2011 by Secret Labs AB
-    Copyright Â© 1995-2011 by Fredrik Lundh and contributors
+    Copyright © 1997-2011 by Secret Labs AB
+    Copyright © 1995-2011 by Fredrik Lundh and contributors
 
 Pillow is the friendly PIL fork. It is
 
-    Copyright Â© 2010-2024 by Jeffrey A. Clark and contributors
+    Copyright © 2010-2024 by Jeffrey A. Clark and contributors
 
 Like PIL, Pillow is licensed under the open source HPND License:
 
@@ -21974,7 +21974,7 @@ Introduction
   encourage you to use the following text:
 
    """
-    Portions of this software are copyright Â© <year> The FreeType
+    Portions of this software are copyright © <year> The FreeType
     Project (www.freetype.org).  All rights reserved.
    """
 
@@ -22440,23 +22440,23 @@ HarfBuzz is licensed under the so-called "Old MIT" license.  Details follow.
 For parts of HarfBuzz that are licensed under different licenses see individual
 files names COPYING in subdirectories where applicable.
 
-Copyright Â© 2010-2022  Google, Inc.
-Copyright Â© 2015-2020  Ebrahim Byagowi
-Copyright Â© 2019,2020  Facebook, Inc.
-Copyright Â© 2012,2015  Mozilla Foundation
-Copyright Â© 2011  Codethink Limited
-Copyright Â© 2008,2010  Nokia Corporation and/or its subsidiary(-ies)
-Copyright Â© 2009  Keith Stribley
-Copyright Â© 2011  Martin Hosken and SIL International
-Copyright Â© 2007  Chris Wilson
-Copyright Â© 2005,2006,2020,2021,2022,2023  Behdad Esfahbod
-Copyright Â© 2004,2007,2008,2009,2010,2013,2021,2022,2023  Red Hat, Inc.
-Copyright Â© 1998-2005  David Turner and Werner Lemberg
-Copyright Â© 2016  Igalia S.L.
-Copyright Â© 2022  Matthias Clasen
-Copyright Â© 2018,2021  Khaled Hosny
-Copyright Â© 2018,2019,2020  Adobe, Inc
-Copyright Â© 2013-2015  Alexei Podtelezhnikov
+Copyright © 2010-2022  Google, Inc.
+Copyright © 2015-2020  Ebrahim Byagowi
+Copyright © 2019,2020  Facebook, Inc.
+Copyright © 2012,2015  Mozilla Foundation
+Copyright © 2011  Codethink Limited
+Copyright © 2008,2010  Nokia Corporation and/or its subsidiary(-ies)
+Copyright © 2009  Keith Stribley
+Copyright © 2011  Martin Hosken and SIL International
+Copyright © 2007  Chris Wilson
+Copyright © 2005,2006,2020,2021,2022,2023  Behdad Esfahbod
+Copyright © 2004,2007,2008,2009,2010,2013,2021,2022,2023  Red Hat, Inc.
+Copyright © 1998-2005  David Turner and Werner Lemberg
+Copyright © 2016  Igalia S.L.
+Copyright © 2022  Matthias Clasen
+Copyright © 2018,2021  Khaled Hosny
+Copyright © 2018,2019,2020  Adobe, Inc
+Copyright © 2013-2015  Alexei Podtelezhnikov
 
 For full copyright notices consult the individual files in the package.
 
@@ -22652,7 +22652,7 @@ The Modified (3-clause) BSD License
 ===================================
 
 Copyright (C)2009-2023 D. R. Commander.  All Rights Reserved.<br>
-Copyright (C)2015 Viktor SzathmÃ¡ry.  All Rights Reserved.
+Copyright (C)2015 Viktor Szathmáry.  All Rights Reserved.
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
@@ -22907,8 +22907,8 @@ be appreciated.
  
 # LibTIFF license
 
-Copyright Â© 1988-1997 Sam Leffler\
-Copyright Â© 1991-1997 Silicon Graphics, Inc.
+Copyright © 1988-1997 Sam Leffler\
+Copyright © 1991-1997 Silicon Graphics, Inc.
 
 Permission to use, copy, modify, distribute, and sell this software and 
 its documentation for any purpose is hereby granted without fee, provided
@@ -23096,7 +23096,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Files: src/obu.c
 
-Copyright Â© 2018-2019, VideoLAN and dav1d authors
+Copyright © 2018-2019, VideoLAN and dav1d authors
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -24026,7 +24026,7 @@ contributors who have re-licensed their code).
 dateutil - Extensions to the standard Python datetime module.
 
 Copyright (c) 2003-2011 - Gustavo Niemeyer <gustavo@niemeyer.net>
-Copyright (c) 2012-2014 - Tomi PievilÃ¤inen <tomi.pievilainen@iki.fi>
+Copyright (c) 2012-2014 - Tomi Pieviläinen <tomi.pievilainen@iki.fi>
 Copyright (c) 2014-2016 - Yaron de Leeuw <me@jarondl.net>
 Copyright (c) 2015-     - Paul Ganssle <paul@ganssle.io>
 Copyright (c) 2015-     - dateutil contributors (see AUTHORS file)
@@ -24540,7 +24540,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 site-packages\pyyaml-6.0.4.dist-info\licenses\LICENSE
-Copyright (c) 2017-2021 Ingy dÃ¶t Net
+Copyright (c) 2017-2021 Ingy döt Net
 Copyright (c) 2006-2016 Kirill Simonov
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
@@ -25595,7 +25595,7 @@ are:
   """
     The MIT License (MIT)
 
-    Copyright (c) 2016 Åukasz Langa
+    Copyright (c) 2016 Łukasz Langa
 
     Permission is hereby granted, free of charge, to any person obtaining a copy
     of this software and associated documentation files (the "Software"), to deal
@@ -25691,9 +25691,9 @@ are:
 
 - pycodestyle, licensed as follows:
   """
-    Copyright Â© 2006-2009 Johann C. Rocholl <johann@rocholl.net>
-    Copyright Â© 2009-2014 Florent Xicluna <florent.xicluna@gmail.com>
-    Copyright Â© 2014-2020 Ian Lee <IanLee1521@gmail.com>
+    Copyright © 2006-2009 Johann C. Rocholl <johann@rocholl.net>
+    Copyright © 2009-2014 Florent Xicluna <florent.xicluna@gmail.com>
+    Copyright © 2014-2020 Ian Lee <IanLee1521@gmail.com>
 
     Licensed under the terms of the Expat License
 
@@ -26383,7 +26383,7 @@ C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\redist\debug_nonredist
 C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\redist\onecore\debug_nonredist
 
 Subject to the License Terms for the software, you may copy and distribute the following
-files with your program in your programâ€™s application local folder or by deploying them
+files with your program in your program’s application local folder or by deploying them
 into the Global Assembly Cache (GAC):
 
 VC\atlmfc\lib\mfcmifc80.dll
@@ -28750,7 +28750,7 @@ SOFTWARE.
 site-packages\setuptools\_vendor\typeguard-4.3.0.dist-info\LICENSE
 This is the MIT license: http://www.opensource.org/licenses/mit-license.php
 
-Copyright (c) Alex GrÃ¶nholm
+Copyright (c) Alex Grönholm
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this
 software and associated documentation files (the "Software"), to deal in the Software
@@ -29882,7 +29882,7 @@ License: MSVC
     C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\redist\onecore\debug_nonredist
 
   Subject to the License Terms for the software, you may copy and
-  distribute the following files with your program in your programâ€™s
+  distribute the following files with your program in your program’s
   application local folder or by deploying them into the Global
   Assembly Cache (GAC):
 
@@ -30666,7 +30666,7 @@ You should have received a copy of the GNU Lesser General Public License
 along with this library; if not, see <https://www.gnu.org/licenses/>.
 
 site-packages\starlette-1.10.0.dist-info\licenses\LICENSE.md
-Copyright Â© 2018, [Encode OSS Ltd](https://www.encode.io/).
+Copyright © 2018, [Encode OSS Ltd](https://www.encode.io/).
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -31712,7 +31712,7 @@ site-packages\timm-1.0.32.dist-info\licenses\LICENSE
    limitations under the License.
 
 site-packages\tomlkit-0.12.0.dist-info\LICENSE
-Copyright (c) 2018 SÃ©bastien Eustace
+Copyright (c) 2018 Sébastien Eustace
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -32232,7 +32232,7 @@ ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGE.
 
 site-packages\torch-2.15.0+cpu.dist-info\licenses\third_party\aiter\LICENSE
-Copyright Â© Advanced Micro Devices, Inc. All rights reserved.
+Copyright © Advanced Micro Devices, Inc. All rights reserved.
 
 MIT License
 
@@ -33231,7 +33231,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 site-packages\torch-2.15.0+cpu.dist-info\licenses\third_party\flash-attention\third_party\aiter\LICENSE
-Copyright Â© Advanced Micro Devices, Inc. All rights reserved.
+Copyright © Advanced Micro Devices, Inc. All rights reserved.
 
 MIT License
 
@@ -36202,7 +36202,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 site-packages\typer-0.25.1.dist-info\licenses\LICENSE
 The MIT License (MIT)
 
-Copyright (c) 2019 SebastiÃ¡n RamÃ­rez
+Copyright (c) 2019 Sebastián Ramírez
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -38760,7 +38760,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 site-packages\uvicorn-0.56.0.dist-info\licenses\LICENSE.md
-Copyright Â© 2017-present, [Encode OSS Ltd](https://www.encode.io/).
+Copyright © 2017-present, [Encode OSS Ltd](https://www.encode.io/).
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
